@@ -1,20 +1,18 @@
 # Hi, I'm Vidya Vijay 👋
 
-🎓 **B.Tech CSE Graduate (2026)** | Aspiring **Software Engineer** focused on **Backend & AI Application Development**.
+🎓 **B.Tech CSE Graduate (2026) - (Minor in ECE)**, LBS College of Engineering, Kasaragod | Focused on quality verification, clear documentation, and practical software engineering.
 
-I enjoy building practical software applications using Python, backend technologies, databases and modern AI tools.
+I build and verify software workflows using Python, SQL, and REST APIs
 
 ---
 
 ### 🛠️ Technical Stack
 
-* **Languages:** Python, SQL, C, Java
-* **Backend & APIs:** Django, Django REST Framework, REST APIs, JWT
-* **Databases:** PostgreSQL, MySQL, MongoDB
-* **Web:** HTML, CSS, JavaScript
-* **DevOps & Tools:** Git, GitHub, Linux, Docker, AWS, Postman, Pytest
-* **AI/ML:** PyTorch, TensorFlow, Scikit-learn, NumPy, Pandas, OpenCV
-* **AI Applications:** RAG, IBM watsonx.ai, IBM Granite, LangChain, ChromaDB, Hugging Face, Transformers, NLP
+* **Languages:** Python, SQL, C, Java, HTML, CSS, JavaScript
+* **Backend & APIs:** Django, Flask, REST APIs
+* **Databases & Tools:** SQLite, Git, GitHub, VS Code, Google Colab, Postman, Burp Suite
+* **ML / AI:** PyTorch, TensorFlow, OpenCV, MediaPipe, ChromaDB, Hugging Face, RAG basics
+
 
 ---
 
@@ -28,43 +26,19 @@ I enjoy building practical software applications using Python, backend technolog
 
 ### 🔨 Currently Building
 
-**JobConnect** — A Python-based recruitment platform with:
 
-* Django / REST APIs
-* PostgreSQL
-* JWT authentication
-* Candidate and recruiter workflows
-* Job search and applications
-* Automated testing
-* Docker
-* AWS deployment
+Small verification and utility repositories on GitHub (starting with test cases, bug notes, and SQL query sets as each piece is completed)
 
-### 🤖 AI Integration
-
-Expanding JobConnect with practical AI capabilities:
-
-* Resume parsing
-* Job description analysis
-* Skill extraction
-* Semantic resume-job matching
-* Embeddings
-* RAG
-* AI-powered skill-gap suggestions
-* LLM-powered career assistance
 
 ---
 
 ### 📚 Currently Learning
 
-* Python Backend Development
-* Django & Django REST Framework
-* PostgreSQL
-* Testing & API Development
-* Linux & Docker
-* AWS
-* LLM Application Development
-* Embeddings & RAG
-* AI Evaluation
+Software testing fundamentals (SDLC/STLC, test cases, API checks)
+
+Practical SQL querying and log/data inspection
+
+Clear technical communication and interview walkthroughs
 
 ---
 
